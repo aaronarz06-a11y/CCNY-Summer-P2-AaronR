@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Climbable
+  - Ground
+  - Enemy
+  - Ammo
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Climbable walls
+    uniqueID: 471474723
+    locked: 0
+  - name: Ground and walls
+    uniqueID: 2489451931
+    locked: 0
+  - name: Score Areas
+    uniqueID: 2111159715
+    locked: 0
+  - name: Weapons
+    uniqueID: 1712279521
+    locked: 0
+  - name: P and E
+    uniqueID: 4114978981
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
